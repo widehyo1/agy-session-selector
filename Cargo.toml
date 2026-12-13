@@ -1,0 +1,26 @@
+[package]
+name = "agy-session-selector"
+version = "0.1.0"
+autobins = false
+edition = "2024"
+rust-version = "1.97"
+description = "TUI utilities for indexing, selecting, and replaying local Antigravity CLI (agy) session transcripts."
+repository = "https://github.com/widehyo1/agy-session-selector"
+readme = "README.md"
+license = "MIT"
+keywords = ["agy", "antigravity", "tui", "session", "cli"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+anyhow = "1"
+arboard = "3.4"
+crossterm = "0.29"
+ratatui = { version = "0.30", features = ["unstable-rendered-line-info"] }
+rusqlite = { version = "0.40.1", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+unicode-width = "0.2"
+
+[[bin]]
+name = "select-agy-session"
+path = "src/main.rs"
